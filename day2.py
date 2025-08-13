@@ -13,12 +13,3 @@
 
 
 #encapsulation
-class Bankaccount:
-    def__int__(self,name,balance):
-     self.Accountholdername=name
-     self.balance =balance
-        
-    def__str__(self):
-    return f"Accountholdername:{self.Accountholdername}"                
-        
-        
